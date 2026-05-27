@@ -1,0 +1,85 @@
+tier,priority_rank,business_name,category,phone,email,address,area,operator,notes,osm_id,lat,lon
+1,1,Delight Bakery,Bakery / Supermarket,+913712220208,akashbarman@icloud.com,"Main Road, 784001",Tezpur Main Road,"Dr P. K. Barman & Jayanta Barman","Open 8AM-9PM Mon-Sun. Has phone+email — top lead.",node/4741358880,26.6251810,92.7969405
+1,2,Assam X-ray Clinic and Laboratory,Diagnostic Lab / Clinic,+913712220846,akashbarman@icloud.com,"Main Road, 784001",Tezpur Main Road,Dr P. K. Barman,"Same operator as Delight Bakery — likely 1 call closes both!",node/6110416389,26.6252183,92.7969558
+1,3,Maha Maya Sweets,Sweet shop / Confectionery,+919435508786,,"Ganesh Mill Chariali, 784001",Ganesh Mill Chariali,,"Festive season opportunity — needs ordering page",node/6096313420,26.6265009,92.8003530
+1,4,JK Electronics,Electronics (Samsung dealer),+918486039619,,"AH Road area",AH Road,,"Samsung dealer = good revenue. Catalog site upsell.",node/6096312814,26.6269463,92.8005202
+1,5,Usha Decorators,Interior Decoration,+918876800626,,"AH Road area",AH Road,,"High ticket service — portfolio site high-value",node/6096312812,26.6264647,92.7999737
+1,6,Brahmaputra Enterprise,Hardware,+917002055105,,"1 Amolapam-Tezpur University Road",Amolapam,,"Near TU — campus customers",node/9742686701,26.6959166,92.8371991
+1,7,Pixel Decoded,Photo Studio,+919101264940,,"Ambikagiri Nagar, Gotlong, 784027",Gotlong,Gokul Barman,"24/7 photo studio. Portfolio site = direct fit.",node/11356647250,26.6523490,92.8019616
+1,8,Rukmini Bibah Bhawan,Wedding / Events Venue,+918876478913,,"Bam Parbatia Bhupen Deka Path, 784001",Bam Parbatia,,"Has Instagram (rukminibibahbhawan2). Booking page upsell.",node/13686135601,26.6398879,92.7812877
+1,9,Hotel N.C.,Hotel / Lodge,03712232470,,"N. C. Road",N. C. Road,,"Budget hotel, 600/night — needs OTA-style site",node/6884187085,26.6201104,92.7949260
+1,10,Huma Tailor,Tailoring / Crafts,+918876669510,,"AH Road",AH Road,,"Phone tucked in addr field — verify before call",node/6096308945,26.6264118,92.8001260
+2,11,Foodzone,Fast Food (multi-cuisine),,,"Main Road",Main Road,,,node/4741597135,26.6255532,92.7966871
+2,12,Hotel Susuma,Restaurant,,,"Mission Chariali area",Mission Chariali,,,node/6093126730,26.6554547,92.7717612
+2,13,Hotel KRC Palace,Hotel,,,"Mahabhairab",Mahabhairab,,,node/6093127322,26.6264988,92.7901220
+2,14,Crescend lodge,Hotel,,,"N. C. Road",N. C. Road,,,node/4741392531,26.6246901,92.7948903
+2,15,Praashanti Tourist Lodge,Hotel,,,"Tezpur south",Tezpur south,,,node/6241259485,26.6192855,92.7946457
+2,16,Hotel Kaustav,Hotel,,,"Tezpur city",Tezpur city,,,node/6248454786,26.6244875,92.7998180
+2,17,h b lodge,Hotel,,,"Tezpur south",Tezpur south,,,node/4290772890,26.6218642,92.7977296
+2,18,Bojanalaya,Restaurant,,,"4th floor (city center)",Tezpur city,,,node/6241239785,26.6246209,92.7985174
+2,19,Spring Valley,Restaurant (coffee/chinese/burger/Indian),,,"Tezpur city — 2 locations seen",Tezpur city,,,node/6241669585,26.6246063,92.7985810
+2,20,Tiffin Restaurant,Restaurant,,,"Tezpur city",Tezpur city,,,node/6241960185,26.6226868,92.7965070
+2,21,Khai Sang,Restaurant,,,"Mahabhairab",Mahabhairab,,"Open 10AM-10:30PM",node/12814909364,26.6277256,92.7921149
+2,22,Nath Hotel,Restaurant,,,"Tezpur outskirts",Tezpur,,,node/6098801920,26.6892046,92.6223845
+2,23,Hotel Brahmaputra,Restaurant,,,"Tezpur outskirts",Tezpur,,,node/6098801921,26.6894544,92.6167492
+2,24,Choran Ahem Karbi Food Centre,Restaurant (regional),,,"Sonitpur south",Sonitpur,,,node/13392430101,26.5743138,93.0455418
+2,25,KRC Homestay,Homestay,,,"Mahabhairab",Mahabhairab,,,node/11747250669,26.6260787,92.7901672
+2,26,The Bhowmick's Bungalow,Guest House,,,"C.K. Das Road",C.K. Das Road,,,node/11638123269,26.6251980,92.7998312
+2,27,MBK Dental Clinic,Dental,,,"Ushanagar, Mahabhairab, 784501",Mahabhairab,,"Dental = highest priority",node/7537159738,26.6424353,92.7934563
+2,28,Dentocare Dental Clinic,Dental,,,"NH 15, Ketekibari, 784501",Ketekibari,,,node/7537159747,26.6550468,92.7715648
+2,29,Swasti Dental Surgeon's Clinic,Dental,,,"Above Sonoscan, N.T Road, Mahabhairab",Mahabhairab,,,node/7537159772,26.6279139,92.7948260
+2,30,Dr.Ahmed Dental Care Centre,Dental,,,"Paruwa Chariali",Paruwa Chariali,,,node/7537159778,26.6527039,92.7949617
+2,31,Tezpur Dental Care,Dental,,,"Ushanagar, Mahabhairab, 784001",Mahabhairab,,,node/7537159790,26.6325190,92.7870700
+2,32,Mech Dental Clinic,Dental,,,"NT Road, Dadara, Ketekibari",Ketekibari,,,node/7537159798,26.6473599,92.7768818
+2,33,Dazzling Smile Dental Clinic,Dental,,,"Subha Complex, Morabharalipar, Majgaon",Majgaon,,,node/7537159802,26.6497952,92.7964018
+2,34,CT Smile Dental Care,Dental,,,"Lokhra, Majgaon, 784501",Majgaon,,,node/7537159808,26.6524914,92.7947476
+2,35,AB's Dental and Implant Clinic,Dental,,,"Opposite Idgah Field",Tezpur,,,node/7537159809,26.6271904,92.7980785
+2,36,Annagiri Surgical & Dental Clinic,Dental,,,"Mahabhairab, 784001",Mahabhairab,,,node/7537159816,26.6312634,92.7930585
+2,37,D K Daimary Clinic,General Clinic,,,"Mahabhairab, 784501",Mahabhairab,,,node/7537159746,26.6306712,92.8053836
+2,38,Dr. Satyajit Boarh Bone & Joint Clinic,Orthopaedic Clinic,,,"Murha Teteli, Basantipur",Basantipur,,,node/7537159749,26.6389017,92.7833173
+2,39,Dr. H.K. Borah,Doctor (general),,,"Darrang College W Road, Mahabhairab",Mahabhairab,,,node/7537159752,26.6331328,92.7954425
+2,40,Goswami Nursing Home,Nursing Home,,,"NH-37A, Mission Chariali, Ketekibari",Mission Chariali,,,node/7537159755,26.6541262,92.7743925
+2,41,Ananta Memorial Hospital,Hospital,,,"Murha Teteli, Bhairabpad",Bhairabpad,,,node/7537159756,26.6351609,92.7839754
+2,42,Global Endosurgery Clinic & Diabetes Care Centre,Specialty Clinic,,,"Ex Police Line Road, Mahabhairab",Mahabhairab,,,node/7537159758,26.6268595,92.8063011
+2,43,Orthopaedic Surgeon (clinic),Orthopaedic Clinic,,,"Basantipur",Basantipur,,,node/7537159762,26.6391998,92.7833004
+2,44,Dr.Tamuli Chamber Eye,Eye Clinic,,,"Tezpur Main Road, Kacharigaon, Mahabhairab",Kacharigaon,,,node/7537159767,26.6270332,92.7899334
+2,45,Dr.M.Borkakati,Doctor,,,"Ushanagar, Mahabhairab, 784501",Ushanagar,,,node/7537159774,26.6399290,92.7902295
+2,46,Dr. Aparajeeta Baruah,Doctor,,,"Ushanagar, Mahabhairab",Ushanagar,,,node/7537159780,26.6424622,92.7925588
+2,47,Dr. Subrata Kakoti - Child Specialist,Pediatrician,,,"Mahabhairab, 784501",Mahabhairab,,,node/7537159781,26.6278244,92.7929097
+2,48,Asha Clinic,General Clinic,,,"Mahabhairab, 784501",Mahabhairab,,,node/7537159789,26.6221602,92.7992363
+2,49,Dr. K. C. Borkotoky,Doctor,,,"Near Pradipbhawan, Darrang College W Road",Mahabhairab,,,node/7537159794,26.6331746,92.7953140
+2,50,Arogya Spine & Pain Care Clinic,Specialty Clinic,,,"NT Road, Kacharigaon",Kacharigaon,,,node/7537159807,26.6278790,92.7899517
+2,51,Matrix Diagnostics Tezpur,Diagnostic Centre,,,"Mahabhairab, 784501",Mahabhairab,,,node/7537159812,26.6275966,92.7951904
+2,52,Apex Healthcare and Diagnostics,Diagnostic Centre,,,"Padmapati Road, Mahabhairab",Mahabhairab,,,node/7537159815,26.6285888,92.7927809
+2,53,Dr. B.R. Kalita Clinic,General Clinic,,,"Shankar Mandir, Cotton Road, Kamarchuburi",Kamarchuburi,,,node/7537159817,26.6259528,92.7851282
+2,54,Capital Drug House and Clinic,Pharmacy + Clinic,,,"Tibeni",Tibeni,,,node/7537159821,26.6283927,92.7898518
+2,55,Active Body Physiotherapy,Physiotherapy,,,"Dhanua Nagar Road, Mahabhairab",Mahabhairab,,,node/7537159826,26.6437931,92.7987740
+2,56,Dr.Monish Kr.Guha's Chamber,Doctor,,,"Mahabhairab, 784001",Mahabhairab,,,node/7537159827,26.6245202,92.7973492
+2,57,Dr. K.P. Chakravarty's Clinic,Clinic,,,"Mahabhairab, 784001",Mahabhairab,,,node/7537159842,26.6318562,92.7984719
+2,58,HKBM Physiotherapy & Rehabilation Centre,Physiotherapy,,,"Tezpur Main Road, Dadara, Ketekibari",Ketekibari,,,node/7537159850,26.6460382,92.7768335
+2,59,Dr. Pradip Baruah Clinic,Clinic,,,"Cotton Road, Bhairabpad",Bhairabpad,,,node/7537159854,26.6261330,92.7840247
+2,60,Skylark Hospital,Hospital,,,"Hospital Road Opp Civil Hospital, 784001",Hospital Road,,,node/6913293231,26.6302423,92.7974206
+2,61,E M M Hospital And Research Centre,Hospital,,,"Ranu Singh Road, 784001",Ranu Singh Road,,,node/6913293236,26.6218315,92.7955672
+2,62,B. K Memorial Hospital Tezpur,Hospital,,,"Natunpura, 784001",Natunpura,,,node/6913293278,26.6252346,92.8004099
+2,63,Orthocare Hospital,Hospital,,,"Tezpur",Tezpur,,,node/13323617001,26.6514037,92.7961644
+2,64,Gogoi Nursing Home Complex,Nursing Home,,,"Sankar Mandir Road",Sankar Mandir Road,,,node/6913054586,26.6280532,92.7859314
+2,65,Medistation Diagnostic,Diagnostic,,,"Tezpur outskirts west",Tezpur,,,node/6098807137,26.6780958,92.6639701
+2,66,New Assam Medical,Pharmacy,,,"AH Road",AH Road,,,node/6096312815,26.6265106,92.8002917
+2,67,Shivam Medicos,Pharmacy,,,"Tezpur city",Tezpur city,,,node/6096313415,26.6281970,92.7974336
+2,68,Subarna Multipurpose,Convenience Store,,,"Ganesh Mill Chariali",Ganesh Mill Chariali,,,node/6096311633,26.6264562,92.7999232
+2,69,Mayur Trade and Furniture,Furniture,,,"AH Road",AH Road,,,node/6096311634,26.6268168,92.8005315
+2,70,Asha Trading,Electrical,,,"AH Road",AH Road,,,node/6096313803,26.6264795,92.8000695
+2,71,Afsa Enterprise,Convenience Store,,,"AH Road",AH Road,,,node/6096312718,26.6264849,92.8001205
+2,72,Maa Bina Hardware,Hardware,,,"AH Road",AH Road,,,node/6096312719,26.6267092,92.8002614
+2,73,City Furnishing,Furniture,,,"Kacharigaon",Kacharigaon,,,node/6098791678,26.6290772,92.7894309
+2,74,Rajdhani Tractors and Agencies,Mahindra Tractor dealer,,,"Tezpur city",Tezpur city,,,node/6093128232,26.6279596,92.7899708
+2,75,Central Book Stall,Stationery / Books,,,"Tezpur city",Tezpur city,,,node/6094600872,26.6273389,92.7906124
+2,76,The Pet Shop,Pet Shop,,,"Tezpur city",Tezpur city,,,node/6098806120,26.6251288,92.7900655
+2,77,Nameri Nursery,Garden Centre,,,"Gotlong",Gotlong,,,node/11356647323,26.6528308,92.8045013
+2,78,Solvex,Health Food,,,"Gotlong",Gotlong,,,node/11356647332,26.6524156,92.7996461
+2,79,City Centre Tiles and Sanitary Showroom,Tiles & Sanitary,,,"Gotlong",Gotlong,,,node/11356647331,26.6536617,92.8067511
+2,80,Dairy Development TMSS Gotlong,Dairy,,,"Gotlong",Gotlong,,,node/11350561739,26.6513766,92.8004624
+2,81,Tezpur Science Academy,Coaching / Education,,,"Mazgaon area",Mazgaon,,,node/11356647340,26.6479986,92.7905795
+2,82,Prem Tea Stall,Tea Stall,,,"Kacharigaon",Kacharigaon,,,node/6098791676,26.6274709,92.7896187
+2,83,SK Bajaj,Bike Dealer,,,"Mission Chariali area",Mission Chariali,,,node/6098806649,26.6485336,92.7750833
+2,84,CG Automobiles,Vespa Dealer,,,"Tezpur",Tezpur,,,node/6098807103,26.6406712,92.7803718
