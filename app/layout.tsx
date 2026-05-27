@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
+import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 
 const sans = Inter({
@@ -8,21 +8,22 @@ const sans = Inter({
   display: "swap",
 });
 
-const display = Cormorant_Garamond({
+const display = Fraunces({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
   variable: "--font-display",
   display: "swap",
+  axes: ["opsz", "SOFT"],
+  style: ["normal", "italic"],
 });
 
 export const metadata: Metadata = {
-  title: "NK Sethia & Sons — Tezpur's Trusted House of Fabric & Apparel",
+  title: "NK Sethia & Sons — Tezpur's House of Fabric",
   description:
-    "A legacy clothing wholesaler in Tezpur, Assam offering Men's, Women's, Kids', Baby, Winter Collection and Uniforms — with curated quality and unmatched value.",
+    "Since 1985, Tezpur's most trusted clothing house. Curated Men's, Women's, Kids', Baby, Winter and Uniform collections — inside Jain Market, Mahabhairab.",
   keywords: [
     "NK Sethia and Sons",
     "Tezpur clothing wholesaler",
-    "Assam clothing store",
+    "Assam fabric store",
     "Jain Market Tezpur",
     "winter collection Tezpur",
     "uniform supplier Assam",
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0A0E1A",
+  themeColor: "#FBF8F2",
   width: "device-width",
   initialScale: 1,
 };
@@ -48,7 +49,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${sans.variable} ${display.variable}`}>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans bg-cream-50 text-ink-900 antialiased">
+        {children}
+      </body>
     </html>
   );
 }

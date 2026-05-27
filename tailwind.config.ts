@@ -9,58 +9,71 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        // Warm editorial cream base
+        cream: {
+          50: "#FBF8F2",
+          100: "#F5EFE3",
+          200: "#EBE2CE",
+          300: "#D9CCAE",
+        },
+        // Deep editorial ink
         ink: {
-          950: "#05070D",
-          900: "#0A0E1A",
-          800: "#0F1424",
-          700: "#161B30",
+          50: "#F4F4F2",
+          100: "#E1E1DC",
+          400: "#5A5C5E",
+          600: "#2A2D33",
+          800: "#161A22",
+          900: "#0B0E14",
+          950: "#06080D",
         },
-        gold: {
-          50: "#FBF6E5",
-          100: "#F4E9C2",
-          200: "#E8D097",
-          300: "#DABE6E",
-          400: "#D4AF37",
-          500: "#B8932A",
-          600: "#8E6F1E",
+        // Sophisticated copper accent (not flashy gold)
+        copper: {
+          50: "#FBEFE7",
+          100: "#F4D8C2",
+          200: "#E5B391",
+          300: "#D08C61",
+          400: "#B45A3C",
+          500: "#964430",
+          600: "#763425",
         },
-        cream: "#FAF6EE",
       },
       fontFamily: {
-        display: ["var(--font-display)", "serif"],
+        display: ["var(--font-display)", "Georgia", "serif"],
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
       },
+      letterSpacing: {
+        editorial: "-0.025em",
+      },
       backgroundImage: {
-        "gold-gradient":
-          "linear-gradient(135deg, #E8D097 0%, #D4AF37 45%, #8E6F1E 100%)",
-        "gold-shine":
-          "linear-gradient(110deg, transparent 30%, rgba(232,208,151,0.6) 50%, transparent 70%)",
-        "radial-gold":
-          "radial-gradient(circle at 50% 0%, rgba(212,175,55,0.18) 0%, transparent 60%)",
+        "copper-gradient":
+          "linear-gradient(135deg, #D08C61 0%, #B45A3C 50%, #763425 100%)",
+        "cream-mesh":
+          "radial-gradient(at 0% 0%, rgba(212, 140, 97, 0.08) 0%, transparent 50%), radial-gradient(at 100% 0%, rgba(180, 90, 60, 0.06) 0%, transparent 50%), radial-gradient(at 50% 100%, rgba(217, 204, 174, 0.12) 0%, transparent 50%)",
       },
       boxShadow: {
-        glass:
-          "0 8px 32px 0 rgba(0,0,0,0.45), inset 0 1px 0 0 rgba(255,255,255,0.08)",
-        gold: "0 10px 40px -10px rgba(212,175,55,0.45)",
+        editorial: "0 1px 2px rgba(11,14,20,0.04), 0 16px 40px -12px rgba(11,14,20,0.10)",
+        lift: "0 30px 60px -20px rgba(11,14,20,0.18), 0 12px 24px -12px rgba(11,14,20,0.10)",
+        ink: "0 24px 60px -20px rgba(11,14,20,0.45)",
       },
       animation: {
-        float: "float 9s ease-in-out infinite",
-        "float-slow": "float 14s ease-in-out infinite",
-        shimmer: "shimmer 3.5s linear infinite",
-        "fade-up": "fadeUp 0.9s ease-out forwards",
+        "float-soft": "float-soft 9s ease-in-out infinite",
+        "float-slower": "float-soft 14s ease-in-out infinite",
+        "rise": "rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both",
+        "marquee": "marquee 40s linear infinite",
+        "spin-slow": "spin 24s linear infinite",
       },
       keyframes: {
-        float: {
-          "0%, 100%": { transform: "translateY(0px) translateX(0px)" },
-          "50%": { transform: "translateY(-22px) translateX(8px)" },
+        "float-soft": {
+          "0%, 100%": { transform: "translate3d(0, 0, 0)" },
+          "50%": { transform: "translate3d(8px, -18px, 0)" },
         },
-        shimmer: {
-          "0%": { backgroundPosition: "-200% 0" },
-          "100%": { backgroundPosition: "200% 0" },
-        },
-        fadeUp: {
-          "0%": { opacity: "0", transform: "translateY(24px)" },
+        rise: {
+          "0%": { opacity: "0", transform: "translateY(28px)" },
           "100%": { opacity: "1", transform: "translateY(0)" },
+        },
+        marquee: {
+          "0%": { transform: "translateX(0)" },
+          "100%": { transform: "translateX(-50%)" },
         },
       },
     },

@@ -4,7 +4,7 @@ import Collections from "@/components/Collections";
 import Heritage from "@/components/Heritage";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import FloatingCallButton from "@/components/FloatingCallButton";
+import FloatingActions from "@/components/FloatingActions";
 
 export default function Page() {
   return (
@@ -15,7 +15,7 @@ export default function Page() {
       <Heritage />
       <Contact />
       <Footer />
-      <FloatingCallButton />
+      <FloatingActions />
     </main>
   );
 }
